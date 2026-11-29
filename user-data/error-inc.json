@@ -2,19 +2,19 @@
   "leaderboardRanks": {
     "overall": {
       "rank": 51,
-      "change": 1
+      "change": 0
     },
     "daily": {
       "rank": 1,
-      "change": 11
+      "change": 0
     },
     "weekly": {
-      "rank": 11,
-      "change": 10
+      "rank": 8,
+      "change": 3
     },
     "monthly": {
-      "rank": 21,
-      "change": 7
+      "rank": 20,
+      "change": 1
     }
   },
   "history": [
@@ -698,6 +698,12 @@
     },
     {
       "date": "2026-11-28",
+      "easy": 58,
+      "medium": 63,
+      "hard": 8
+    },
+    {
+      "date": "2026-11-29",
       "easy": 58,
       "medium": 63,
       "hard": 8
