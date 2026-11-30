@@ -130,8 +130,48 @@
     "rankChange": 0
   },
   {
+    "name": "ARCHANA KUMARI",
+    "id": "archana60",
+    "data": {
+      "easySolved": 98,
+      "mediumSolved": 63,
+      "hardSolved": 2
+    },
+    "score": 297
+  },
+  {
+    "name": "Aryan Shashikant Patil",
+    "id": "aryanpatil123",
+    "data": {
+      "easySolved": 131,
+      "mediumSolved": 184,
+      "hardSolved": 16
+    },
+    "score": 763
+  },
+  {
     "name": "Samruddhi Garge",
     "id": "Samruddhi_garge",
+    "data": {
+      "easySolved": 0,
+      "mediumSolved": 0,
+      "hardSolved": 0
+    },
+    "score": 0
+  },
+  {
+    "name": "Sarthak Joshi",
+    "id": "16cris16",
+    "data": {
+      "easySolved": 0,
+      "mediumSolved": 0,
+      "hardSolved": 0
+    },
+    "score": 0
+  },
+  {
+    "name": "Aryan Botre",
+    "id": "aryanbotre18",
     "data": {
       "easySolved": 0,
       "mediumSolved": 0,
@@ -160,46 +200,6 @@
     "score": 544
   },
   {
-    "name": "ARCHANA KUMARI",
-    "id": "archana60",
-    "data": {
-      "easySolved": 98,
-      "mediumSolved": 63,
-      "hardSolved": 2
-    },
-    "score": 297
-  },
-  {
-    "name": "Meet Kasat ",
-    "id": "MK_2006",
-    "data": {
-      "easySolved": 16,
-      "mediumSolved": 10,
-      "hardSolved": 3
-    },
-    "score": 61
-  },
-  {
-    "name": "Sarthak Joshi",
-    "id": "16cris16",
-    "data": {
-      "easySolved": 0,
-      "mediumSolved": 0,
-      "hardSolved": 0
-    },
-    "score": 0
-  },
-  {
-    "name": "Aryan Botre",
-    "id": "aryanbotre18",
-    "data": {
-      "easySolved": 0,
-      "mediumSolved": 0,
-      "hardSolved": 0
-    },
-    "score": 0
-  },
-  {
     "name": "Neevan Redkar",
     "id": "neevs1",
     "data": {
@@ -220,14 +220,14 @@
     "score": 0
   },
   {
-    "name": "Aryan Shashikant Patil",
-    "id": "aryanpatil123",
+    "name": "Meet Kasat ",
+    "id": "MK_2006",
     "data": {
-      "easySolved": 131,
-      "mediumSolved": 184,
-      "hardSolved": 16
+      "easySolved": 16,
+      "mediumSolved": 10,
+      "hardSolved": 3
     },
-    "score": 763
+    "score": 61
   },
   {
     "name": "Vanshika Khanna",
@@ -360,26 +360,6 @@
     "rankChange": 0
   },
   {
-    "name": "Yash Gaiwkad",
-    "id": "yash_gaikwad_08",
-    "data": {
-      "easySolved": 19,
-      "mediumSolved": 17,
-      "hardSolved": 0
-    },
-    "score": 70
-  },
-  {
-    "name": "Honath Bankar",
-    "id": "RiYo8264",
-    "data": {
-      "easySolved": 0,
-      "mediumSolved": 0,
-      "hardSolved": 0
-    },
-    "score": 0
-  },
-  {
     "name": "Shubhra Jadhav",
     "id": "shubhraraa",
     "data": {
@@ -388,6 +368,16 @@
       "hardSolved": 0
     },
     "score": 0
+  },
+  {
+    "name": "YASH YOGESH BORA",
+    "id": "yashbora",
+    "data": {
+      "easySolved": 178,
+      "mediumSolved": 217,
+      "hardSolved": 31
+    },
+    "score": 984
   },
   {
     "name": "SHREYA KULKARNI",
@@ -400,16 +390,6 @@
     "score": 643
   },
   {
-    "name": "Harshal Mahajan",
-    "id": "Harshal2613",
-    "data": {
-      "easySolved": 109,
-      "mediumSolved": 86,
-      "hardSolved": 7
-    },
-    "score": 402
-  },
-  {
     "name": "Harshad Bhalsing",
     "id": "harsh-0_2",
     "data": {
@@ -420,6 +400,16 @@
     "score": 1918
   },
   {
+    "name": "Honath Bankar",
+    "id": "RiYo8264",
+    "data": {
+      "easySolved": 0,
+      "mediumSolved": 0,
+      "hardSolved": 0
+    },
+    "score": 0
+  },
+  {
     "name": "Ajinkya Ashish Moharir",
     "id": "AjinkyaMoharir",
     "data": {
@@ -428,16 +418,6 @@
       "hardSolved": 3
     },
     "score": 261
-  },
-  {
-    "name": "YASH YOGESH BORA",
-    "id": "yashbora",
-    "data": {
-      "easySolved": 178,
-      "mediumSolved": 217,
-      "hardSolved": 31
-    },
-    "score": 984
   },
   {
     "name": "Aryan Anoop Parihar",
@@ -458,6 +438,26 @@
       "hardSolved": 4
     },
     "score": 84
+  },
+  {
+    "name": "Harshal Mahajan",
+    "id": "Harshal2613",
+    "data": {
+      "easySolved": 109,
+      "mediumSolved": 86,
+      "hardSolved": 7
+    },
+    "score": 402
+  },
+  {
+    "name": "Yash Gaiwkad",
+    "id": "yash_gaikwad_08",
+    "data": {
+      "easySolved": 19,
+      "mediumSolved": 17,
+      "hardSolved": 0
+    },
+    "score": 70
   },
   {
     "name": "Vedant Banaitkar",
@@ -603,26 +603,6 @@
     "rankChange": 0
   },
   {
-    "name": "Shrinidhi Upadhye",
-    "id": "shirya205",
-    "data": {
-      "easySolved": 27,
-      "mediumSolved": 35,
-      "hardSolved": 10
-    },
-    "score": 182
-  },
-  {
-    "name": "Anurag",
-    "id": "anuragmuley",
-    "data": {
-      "easySolved": 227,
-      "mediumSolved": 244,
-      "hardSolved": 12
-    },
-    "score": 1019
-  },
-  {
     "name": "Abhishek Laxman Guntuk",
     "id": "abhi_guntuk_",
     "data": {
@@ -633,14 +613,14 @@
     "score": 285
   },
   {
-    "name": "Shrutika Bhosale",
-    "id": "Shrutika_20",
+    "name": "Shrinidhi Upadhye",
+    "id": "shirya205",
     "data": {
-      "easySolved": 9,
-      "mediumSolved": 6,
-      "hardSolved": 0
+      "easySolved": 27,
+      "mediumSolved": 35,
+      "hardSolved": 10
     },
-    "score": 27
+    "score": 182
   },
   {
     "name": "Aditya sarse",
@@ -653,24 +633,24 @@
     "score": 411
   },
   {
-    "name": "Saniya Gupte",
-    "id": "SaniyaGupte",
+    "name": "Anurag",
+    "id": "anuragmuley",
     "data": {
-      "easySolved": 179,
-      "mediumSolved": 224,
+      "easySolved": 227,
+      "mediumSolved": 244,
       "hardSolved": 12
     },
-    "score": 911
+    "score": 1019
   },
   {
-    "name": "Triveni Waghole",
-    "id": "Triveni_24",
+    "name": "Shrutika Bhosale",
+    "id": "Shrutika_20",
     "data": {
-      "easySolved": 31,
-      "mediumSolved": 12,
-      "hardSolved": 1
+      "easySolved": 9,
+      "mediumSolved": 6,
+      "hardSolved": 0
     },
-    "score": 72
+    "score": 27
   },
   {
     "name": "Atharv Kirulkar",
@@ -691,6 +671,26 @@
       "hardSolved": 0
     },
     "score": 21
+  },
+  {
+    "name": "Triveni Waghole",
+    "id": "Triveni_24",
+    "data": {
+      "easySolved": 31,
+      "mediumSolved": 12,
+      "hardSolved": 1
+    },
+    "score": 72
+  },
+  {
+    "name": "Saniya Gupte",
+    "id": "SaniyaGupte",
+    "data": {
+      "easySolved": 179,
+      "mediumSolved": 224,
+      "hardSolved": 12
+    },
+    "score": 911
   },
   {
     "name": "Shreyas Dabke",
@@ -810,56 +810,6 @@
     "rankChange": 0
   },
   {
-    "name": "Siddhant Chavan",
-    "id": "ohJYjmBzFo",
-    "data": {
-      "easySolved": 80,
-      "mediumSolved": 54,
-      "hardSolved": 3
-    },
-    "score": 257
-  },
-  {
-    "name": "Chirag Budhbaware",
-    "id": "chiragbudhbaware",
-    "data": {
-      "easySolved": 21,
-      "mediumSolved": 15,
-      "hardSolved": 1
-    },
-    "score": 71
-  },
-  {
-    "name": "Sanskruti Thakur",
-    "id": "Sanskruti_2008",
-    "data": {
-      "easySolved": 93,
-      "mediumSolved": 9,
-      "hardSolved": 2
-    },
-    "score": 130
-  },
-  {
-    "name": "RITIKA PARADKAR",
-    "id": "RTVAYzNCFF",
-    "data": {
-      "easySolved": 0,
-      "mediumSolved": 0,
-      "hardSolved": 0
-    },
-    "score": 0
-  },
-  {
-    "name": "Soham Sandeep Gurav",
-    "id": "sohmh",
-    "data": {
-      "easySolved": 1,
-      "mediumSolved": 0,
-      "hardSolved": 0
-    },
-    "score": 1
-  },
-  {
     "name": "Sakshi Arun Kapase",
     "id": "Sakshi_Kapase",
     "data": {
@@ -868,26 +818,6 @@
       "hardSolved": 0
     },
     "score": 135
-  },
-  {
-    "name": "Kartik Bodke",
-    "id": "kartikbodke",
-    "data": {
-      "easySolved": 44,
-      "mediumSolved": 41,
-      "hardSolved": 7
-    },
-    "score": 202
-  },
-  {
-    "name": "rohanonleetcode :P",
-    "id": "Rohan-Mali",
-    "data": {
-      "easySolved": 346,
-      "mediumSolved": 302,
-      "hardSolved": 27
-    },
-    "score": 1387
   },
   {
     "name": "Jeet Sudhish Pachpande",
@@ -900,14 +830,14 @@
     "score": 483
   },
   {
-    "name": "Vishwajit Hodgar",
-    "id": "vishwajit15-git",
+    "name": "Chirag Budhbaware",
+    "id": "chiragbudhbaware",
     "data": {
-      "easySolved": 69,
-      "mediumSolved": 84,
-      "hardSolved": 11
+      "easySolved": 21,
+      "mediumSolved": 15,
+      "hardSolved": 1
     },
-    "score": 376
+    "score": 71
   },
   {
     "name": "Atharv Arvind Deshmukh",
@@ -918,6 +848,76 @@
       "hardSolved": 6
     },
     "score": 129
+  },
+  {
+    "name": "Soham Sandeep Gurav",
+    "id": "sohmh",
+    "data": {
+      "easySolved": 1,
+      "mediumSolved": 0,
+      "hardSolved": 0
+    },
+    "score": 1
+  },
+  {
+    "name": "Sanskruti Thakur",
+    "id": "Sanskruti_2008",
+    "data": {
+      "easySolved": 93,
+      "mediumSolved": 9,
+      "hardSolved": 2
+    },
+    "score": 130
+  },
+  {
+    "name": "rohanonleetcode :P",
+    "id": "Rohan-Mali",
+    "data": {
+      "easySolved": 346,
+      "mediumSolved": 302,
+      "hardSolved": 27
+    },
+    "score": 1387
+  },
+  {
+    "name": "Vishwajit Hodgar",
+    "id": "vishwajit15-git",
+    "data": {
+      "easySolved": 69,
+      "mediumSolved": 84,
+      "hardSolved": 11
+    },
+    "score": 376
+  },
+  {
+    "name": "Kartik Bodke",
+    "id": "kartikbodke",
+    "data": {
+      "easySolved": 44,
+      "mediumSolved": 41,
+      "hardSolved": 7
+    },
+    "score": 202
+  },
+  {
+    "name": "Siddhant Chavan",
+    "id": "ohJYjmBzFo",
+    "data": {
+      "easySolved": 80,
+      "mediumSolved": 54,
+      "hardSolved": 3
+    },
+    "score": 257
+  },
+  {
+    "name": "RITIKA PARADKAR",
+    "id": "RTVAYzNCFF",
+    "data": {
+      "easySolved": 0,
+      "mediumSolved": 0,
+      "hardSolved": 0
+    },
+    "score": 0
   },
   {
     "name": "Nirali",
@@ -972,24 +972,14 @@
     "rankChange": 0
   },
   {
-    "name": "Khwaish Garg",
-    "id": "KhwaishGarg",
+    "name": "Abhinav Deval",
+    "id": "abhinav_deval07",
     "data": {
-      "easySolved": 119,
-      "mediumSolved": 71,
-      "hardSolved": 13
+      "easySolved": 122,
+      "mediumSolved": 154,
+      "hardSolved": 32
     },
-    "score": 397
-  },
-  {
-    "name": "Pari Patel",
-    "id": "PariChess07",
-    "data": {
-      "easySolved": 254,
-      "mediumSolved": 276,
-      "hardSolved": 46
-    },
-    "score": 1312
+    "score": 744
   },
   {
     "name": "Rishab Chandgothia",
@@ -1002,16 +992,6 @@
     "score": 787
   },
   {
-    "name": "Vishal raut",
-    "id": "vishalraut21066",
-    "data": {
-      "easySolved": 0,
-      "mediumSolved": 0,
-      "hardSolved": 0
-    },
-    "score": 0
-  },
-  {
     "name": "Mythri",
     "id": "mythri_05",
     "data": {
@@ -1020,16 +1000,6 @@
       "hardSolved": 4
     },
     "score": 373
-  },
-  {
-    "name": "Yashaswini KP",
-    "id": "Yashaswini_K_P",
-    "data": {
-      "easySolved": 158,
-      "mediumSolved": 218,
-      "hardSolved": 24
-    },
-    "score": 932
   },
   {
     "name": "PRASATH S",
@@ -1042,44 +1012,24 @@
     "score": 1090
   },
   {
-    "name": "Nikhil",
-    "id": "Nick_kaushik",
+    "name": "Diya Rambhai Odedara",
+    "id": "Diya_Rambhai_Odedara",
     "data": {
-      "easySolved": 390,
-      "mediumSolved": 787,
-      "hardSolved": 187
+      "easySolved": 127,
+      "mediumSolved": 174,
+      "hardSolved": 77
     },
-    "score": 3686
+    "score": 1034
   },
   {
-    "name": "Abhinav Deval",
-    "id": "abhinav_deval07",
+    "name": "Yashaswini KP",
+    "id": "Yashaswini_K_P",
     "data": {
-      "easySolved": 122,
-      "mediumSolved": 154,
-      "hardSolved": 32
+      "easySolved": 158,
+      "mediumSolved": 218,
+      "hardSolved": 24
     },
-    "score": 744
-  },
-  {
-    "name": "Sameer Upadhyay",
-    "id": "sameer2028",
-    "data": {
-      "easySolved": 160,
-      "mediumSolved": 183,
-      "hardSolved": 10
-    },
-    "score": 759
-  },
-  {
-    "name": "Anushka Prasad",
-    "id": "TvQh01XNNR",
-    "data": {
-      "easySolved": 36,
-      "mediumSolved": 13,
-      "hardSolved": 2
-    },
-    "score": 85
+    "score": 932
   },
   {
     "name": "sharon",
@@ -1092,6 +1042,16 @@
     "score": 177
   },
   {
+    "name": "Khwaish Garg",
+    "id": "KhwaishGarg",
+    "data": {
+      "easySolved": 119,
+      "mediumSolved": 71,
+      "hardSolved": 13
+    },
+    "score": 397
+  },
+  {
     "name": "Mahalaxmi K",
     "id": "Maha_0604",
     "data": {
@@ -1100,6 +1060,36 @@
       "hardSolved": 10
     },
     "score": 645
+  },
+  {
+    "name": "Vishal raut",
+    "id": "vishalraut21066",
+    "data": {
+      "easySolved": 0,
+      "mediumSolved": 0,
+      "hardSolved": 0
+    },
+    "score": 0
+  },
+  {
+    "name": "Nikhil",
+    "id": "Nick_kaushik",
+    "data": {
+      "easySolved": 390,
+      "mediumSolved": 787,
+      "hardSolved": 187
+    },
+    "score": 3686
+  },
+  {
+    "name": "Sameer Upadhyay",
+    "id": "sameer2028",
+    "data": {
+      "easySolved": 160,
+      "mediumSolved": 183,
+      "hardSolved": 10
+    },
+    "score": 759
   },
   {
     "name": "M R Krishni",
@@ -1112,6 +1102,16 @@
     "score": 156
   },
   {
+    "name": "Pari Patel",
+    "id": "PariChess07",
+    "data": {
+      "easySolved": 254,
+      "mediumSolved": 276,
+      "hardSolved": 46
+    },
+    "score": 1312
+  },
+  {
     "name": "Roshan Singh",
     "id": "roshankumar0036singh",
     "data": {
@@ -1122,14 +1122,14 @@
     "score": 497
   },
   {
-    "name": "Diya Rambhai Odedara",
-    "id": "Diya_Rambhai_Odedara",
+    "name": "Anushka Prasad",
+    "id": "TvQh01XNNR",
     "data": {
-      "easySolved": 127,
-      "mediumSolved": 174,
-      "hardSolved": 77
+      "easySolved": 36,
+      "mediumSolved": 13,
+      "hardSolved": 2
     },
-    "score": 1034
+    "score": 85
   },
   {
     "name": "subhashri nath",
@@ -1243,14 +1243,14 @@
     "score": 12
   },
   {
-    "name": "Sayondeep Daripa",
-    "id": "PrimeLogic",
+    "name": "srushti rajesh shete",
+    "id": "srushtishete18",
     "data": {
-      "easySolved": 474,
-      "mediumSolved": 383,
-      "hardSolved": 61
+      "easySolved": 111,
+      "mediumSolved": 116,
+      "hardSolved": 6
     },
-    "score": 1928
+    "score": 489
   },
   {
     "name": "Piyush",
@@ -1263,24 +1263,14 @@
     "score": 0
   },
   {
-    "name": "Maanya Danayak",
-    "id": "maanyadanayak",
+    "name": "Punya NHCE",
+    "id": "Punnya_956",
     "data": {
-      "easySolved": 55,
-      "mediumSolved": 73,
-      "hardSolved": 8
+      "easySolved": 190,
+      "mediumSolved": 257,
+      "hardSolved": 16
     },
-    "score": 314
-  },
-  {
-    "name": "Raviteja P",
-    "id": "Bat-ravi",
-    "data": {
-      "easySolved": 284,
-      "mediumSolved": 602,
-      "hardSolved": 93
-    },
-    "score": 2555
+    "score": 1041
   },
   {
     "name": "Challa Uday Kumar",
@@ -1293,6 +1283,16 @@
     "score": 459
   },
   {
+    "name": "Sayondeep Daripa",
+    "id": "PrimeLogic",
+    "data": {
+      "easySolved": 474,
+      "mediumSolved": 383,
+      "hardSolved": 61
+    },
+    "score": 1928
+  },
+  {
     "name": "Priya B",
     "id": "priya-codegaku",
     "data": {
@@ -1303,44 +1303,14 @@
     "score": 713
   },
   {
-    "name": "Shivam Gupta",
-    "id": "shivamgupta1151",
+    "name": "Raviteja P",
+    "id": "Bat-ravi",
     "data": {
-      "easySolved": 76,
-      "mediumSolved": 112,
-      "hardSolved": 29
+      "easySolved": 284,
+      "mediumSolved": 602,
+      "hardSolved": 93
     },
-    "score": 557
-  },
-  {
-    "name": "Punya NHCE",
-    "id": "Punnya_956",
-    "data": {
-      "easySolved": 190,
-      "mediumSolved": 257,
-      "hardSolved": 16
-    },
-    "score": 1041
-  },
-  {
-    "name": "srushti rajesh shete",
-    "id": "srushtishete18",
-    "data": {
-      "easySolved": 111,
-      "mediumSolved": 116,
-      "hardSolved": 6
-    },
-    "score": 489
-  },
-  {
-    "name": "Ridima",
-    "id": "dojakit",
-    "data": {
-      "easySolved": 167,
-      "mediumSolved": 142,
-      "hardSolved": 17
-    },
-    "score": 678
+    "score": 2555
   },
   {
     "name": "Dev Patel",
@@ -1353,34 +1323,34 @@
     "score": 687
   },
   {
-    "name": "Aayan Rashid",
-    "id": "dis_MantLe",
+    "name": "Shivam Gupta",
+    "id": "shivamgupta1151",
     "data": {
-      "easySolved": 101,
-      "mediumSolved": 175,
-      "hardSolved": 19
+      "easySolved": 76,
+      "mediumSolved": 112,
+      "hardSolved": 29
     },
-    "score": 721
+    "score": 557
   },
   {
-    "name": "sagar nikat",
-    "id": "sagarnikat",
+    "name": "Ridima",
+    "id": "dojakit",
     "data": {
-      "easySolved": 97,
-      "mediumSolved": 140,
-      "hardSolved": 36
+      "easySolved": 167,
+      "mediumSolved": 142,
+      "hardSolved": 17
     },
-    "score": 697
+    "score": 678
   },
   {
-    "name": "Yash Kadam",
-    "id": "kadamyash4812",
+    "name": "Maanya Danayak",
+    "id": "maanyadanayak",
     "data": {
-      "easySolved": 21,
-      "mediumSolved": 2,
-      "hardSolved": 1
+      "easySolved": 55,
+      "mediumSolved": 73,
+      "hardSolved": 8
     },
-    "score": 32
+    "score": 314
   },
   {
     "name": "Anshika Agrawal",
@@ -1393,6 +1363,36 @@
     "score": 65
   },
   {
+    "name": "sagar nikat",
+    "id": "sagarnikat",
+    "data": {
+      "easySolved": 97,
+      "mediumSolved": 140,
+      "hardSolved": 36
+    },
+    "score": 697
+  },
+  {
+    "name": "Aayan Rashid",
+    "id": "dis_MantLe",
+    "data": {
+      "easySolved": 101,
+      "mediumSolved": 175,
+      "hardSolved": 19
+    },
+    "score": 721
+  },
+  {
+    "name": "Elmajdoubi Yassine",
+    "id": "0x_naoki",
+    "data": {
+      "easySolved": 435,
+      "mediumSolved": 717,
+      "hardSolved": 150
+    },
+    "score": 3336
+  },
+  {
     "name": "Divya Jadhav",
     "id": "divya_jadhav05",
     "data": {
@@ -1401,16 +1401,6 @@
       "hardSolved": 4
     },
     "score": 409
-  },
-  {
-    "name": "Kiran Zagade",
-    "id": "Kiran_zagade",
-    "data": {
-      "easySolved": 72,
-      "mediumSolved": 46,
-      "hardSolved": 2
-    },
-    "score": 220
   },
   {
     "name": "Darshan Dalvi",
@@ -1423,13 +1413,23 @@
     "score": 291
   },
   {
-    "name": "Elmajdoubi Yassine",
-    "id": "0x_naoki",
+    "name": "Yash Kadam",
+    "id": "kadamyash4812",
     "data": {
-      "easySolved": 435,
-      "mediumSolved": 717,
-      "hardSolved": 150
+      "easySolved": 21,
+      "mediumSolved": 2,
+      "hardSolved": 1
     },
-    "score": 3336
+    "score": 32
+  },
+  {
+    "name": "Kiran Zagade",
+    "id": "Kiran_zagade",
+    "data": {
+      "easySolved": 72,
+      "mediumSolved": 46,
+      "hardSolved": 2
+    },
+    "score": 220
   }
 ]
