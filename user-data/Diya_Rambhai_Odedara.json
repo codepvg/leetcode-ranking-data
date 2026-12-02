@@ -1073,29 +1073,35 @@
       "easy": 127,
       "medium": 175,
       "hard": 77
+    },
+    {
+      "date": "2026-12-02",
+      "easy": 126,
+      "medium": 178,
+      "hard": 77
     }
   ],
   "leaderboardRanks": {
     "overall": {
-      "rank": 11,
-      "change": 0
+      "rank": 10,
+      "change": 1
     },
     "daily": {
-      "rank": 7,
-      "change": 0
+      "rank": 2,
+      "change": 5
     },
     "weekly": {
-      "rank": 4,
-      "change": -2
+      "rank": 2,
+      "change": 2
     },
     "monthly": {
-      "rank": 6,
-      "change": -3
+      "rank": 3,
+      "change": 3
     }
   },
   "streak": {
-    "current": 17,
+    "current": 1,
     "longest": 22,
-    "lastActiveDate": "2026-11-30"
+    "lastActiveDate": "2026-12-02"
   }
 }
