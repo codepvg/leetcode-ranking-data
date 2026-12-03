@@ -5,16 +5,16 @@
       "change": 0
     },
     "daily": {
-      "rank": 4,
-      "change": 3
+      "rank": 7,
+      "change": 0
     },
     "weekly": {
-      "rank": 20,
-      "change": 4
+      "rank": 19,
+      "change": 1
     },
     "monthly": {
-      "rank": 25,
-      "change": 2
+      "rank": 27,
+      "change": -2
     }
   },
   "history": [
@@ -638,6 +638,12 @@
     },
     {
       "date": "2026-12-02",
+      "easy": 193,
+      "medium": 67,
+      "hard": 4
+    },
+    {
+      "date": "2026-12-03",
       "easy": 193,
       "medium": 67,
       "hard": 4
