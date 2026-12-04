@@ -1,6 +1,21 @@
 {
-  "sync_time": "2026-12-04T14:36:53.242Z",
-  "rank_changes": [],
+  "sync_time": "2026-12-04T14:52:02.416Z",
+  "rank_changes": [
+    {
+      "username": "Diya Rambhai Odedara",
+      "id": "Diya_Rambhai_Odedara",
+      "old_rank": 11,
+      "new_rank": 10,
+      "rank_delta": 1
+    },
+    {
+      "username": "Punya NHCE",
+      "id": "Punnya_956",
+      "old_rank": 10,
+      "new_rank": 11,
+      "rank_delta": -1
+    }
+  ],
   "new_users": [],
   "total_new_solves": 1,
   "users_with_new_solves": 1,
