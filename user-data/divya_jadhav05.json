@@ -5,16 +5,16 @@
       "change": 0
     },
     "daily": {
-      "rank": 11,
-      "change": 0
+      "rank": 5,
+      "change": 4
     },
     "weekly": {
       "rank": 19,
       "change": 0
     },
     "monthly": {
-      "rank": 25,
-      "change": 2
+      "rank": 22,
+      "change": 5
     }
   },
   "history": [
@@ -650,14 +650,14 @@
     },
     {
       "date": "2026-12-04",
-      "easy": 193,
+      "easy": 194,
       "medium": 67,
       "hard": 4
     }
   ],
   "streak": {
-    "current": 0,
+    "current": 1,
     "longest": 18,
-    "lastActiveDate": "2026-12-02"
+    "lastActiveDate": "2026-12-04"
   }
 }
