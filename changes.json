@@ -1,8 +1,37 @@
 {
-  "sync_time": "2026-12-04T15:22:26.561Z",
-  "rank_changes": [],
+  "sync_time": "2026-12-04T20:32:24.984Z",
+  "rank_changes": [
+    {
+      "username": "Darshan Dalvi",
+      "id": "error-inc",
+      "old_rank": 51,
+      "new_rank": 50,
+      "rank_delta": 1
+    },
+    {
+      "username": "ARCHANA KUMARI",
+      "id": "archana60",
+      "old_rank": 50,
+      "new_rank": 51,
+      "rank_delta": -1
+    },
+    {
+      "username": "M R Krishni",
+      "id": "krishni_",
+      "old_rank": 65,
+      "new_rank": 64,
+      "rank_delta": 1
+    },
+    {
+      "username": "Yash Jawale",
+      "id": "Cross440",
+      "old_rank": 64,
+      "new_rank": 65,
+      "rank_delta": -1
+    }
+  ],
   "new_users": [],
-  "total_new_solves": 0,
-  "users_with_new_solves": 0,
-  "no_changes": true
+  "total_new_solves": 7,
+  "users_with_new_solves": 7,
+  "no_changes": false
 }
