@@ -2,14 +2,14 @@
   "leaderboardRanks": {
     "overall": {
       "rank": 97,
-      "change": -2
+      "change": 0
     },
     "daily": {
-      "rank": 14,
+      "rank": 1,
       "change": 0
     },
     "weekly": {
-      "rank": 46,
+      "rank": 45,
       "change": 0
     },
     "monthly": {
@@ -800,6 +800,12 @@
     },
     {
       "date": "2026-12-06",
+      "easy": 7,
+      "medium": 1,
+      "hard": 1
+    },
+    {
+      "date": "2026-12-07",
       "easy": 7,
       "medium": 1,
       "hard": 1

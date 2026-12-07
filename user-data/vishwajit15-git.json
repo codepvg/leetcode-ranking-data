@@ -1961,6 +1961,12 @@
       "easy": 69,
       "medium": 85,
       "hard": 11
+    },
+    {
+      "date": "2026-12-07",
+      "easy": 69,
+      "medium": 85,
+      "hard": 11
     }
   ],
   "leaderboardRanks": {
@@ -1969,16 +1975,16 @@
       "change": 0
     },
     "daily": {
-      "rank": 9,
-      "change": 11
-    },
-    "weekly": {
-      "rank": 24,
+      "rank": 1,
       "change": 0
     },
+    "weekly": {
+      "rank": 23,
+      "change": 1
+    },
     "monthly": {
-      "rank": 20,
-      "change": -1
+      "rank": 22,
+      "change": -2
     }
   },
   "streak": {
