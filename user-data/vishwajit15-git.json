@@ -1964,7 +1964,7 @@
     },
     {
       "date": "2026-12-07",
-      "easy": 69,
+      "easy": 70,
       "medium": 85,
       "hard": 11
     }
@@ -1976,20 +1976,20 @@
     },
     "daily": {
       "rank": 12,
-      "change": 0
+      "change": -3
     },
     "weekly": {
-      "rank": 24,
-      "change": 0
+      "rank": 23,
+      "change": 1
     },
     "monthly": {
-      "rank": 23,
-      "change": -3
+      "rank": 21,
+      "change": -1
     }
   },
   "streak": {
-    "current": 1,
+    "current": 2,
     "longest": 28,
-    "lastActiveDate": "2026-12-06"
+    "lastActiveDate": "2026-12-07"
   }
 }
