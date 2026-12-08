@@ -4,12 +4,38 @@
     "id": "PrimeLogic",
     "data": {
       "easySolved": 12,
-      "mediumSolved": 28,
+      "mediumSolved": 29,
       "hardSolved": 9,
-      "totalSolved": 49
+      "totalSolved": 50
     },
-    "score": 141,
+    "score": 144,
     "originalRank": 1,
+    "rankChange": 0
+  },
+  {
+    "name": "sagar nikat",
+    "id": "sagarnikat",
+    "data": {
+      "easySolved": 8,
+      "mediumSolved": 15,
+      "hardSolved": 8,
+      "totalSolved": 31
+    },
+    "score": 93,
+    "originalRank": 2,
+    "rankChange": 0
+  },
+  {
+    "name": "Diya Rambhai Odedara",
+    "id": "Diya_Rambhai_Odedara",
+    "data": {
+      "easySolved": 6,
+      "mediumSolved": 15,
+      "hardSolved": 8,
+      "totalSolved": 29
+    },
+    "score": 91,
+    "originalRank": 3,
     "rankChange": 0
   },
   {
@@ -22,34 +48,8 @@
       "totalSolved": 32
     },
     "score": 90,
-    "originalRank": 2,
-    "rankChange": "+2"
-  },
-  {
-    "name": "sagar nikat",
-    "id": "sagarnikat",
-    "data": {
-      "easySolved": 8,
-      "mediumSolved": 14,
-      "hardSolved": 8,
-      "totalSolved": 30
-    },
-    "score": 90,
-    "originalRank": 2,
-    "rankChange": 0
-  },
-  {
-    "name": "Diya Rambhai Odedara",
-    "id": "Diya_Rambhai_Odedara",
-    "data": {
-      "easySolved": 6,
-      "mediumSolved": 14,
-      "hardSolved": 8,
-      "totalSolved": 28
-    },
-    "score": 88,
     "originalRank": 4,
-    "rankChange": "-1"
+    "rankChange": 0
   },
   {
     "name": "Pari Patel",
@@ -108,11 +108,11 @@
     "id": "rishab11250",
     "data": {
       "easySolved": 19,
-      "mediumSolved": 14,
+      "mediumSolved": 15,
       "hardSolved": 0,
-      "totalSolved": 33
+      "totalSolved": 34
     },
-    "score": 61,
+    "score": 64,
     "originalRank": 9,
     "rankChange": "+1"
   },
@@ -121,13 +121,26 @@
     "id": "Punnya_956",
     "data": {
       "easySolved": 10,
-      "mediumSolved": 14,
+      "mediumSolved": 15,
       "hardSolved": 1,
-      "totalSolved": 25
+      "totalSolved": 26
     },
-    "score": 57,
+    "score": 60,
     "originalRank": 10,
     "rankChange": "-1"
+  },
+  {
+    "name": "Sameer Upadhyay",
+    "id": "sameer2028",
+    "data": {
+      "easySolved": 12,
+      "mediumSolved": 15,
+      "hardSolved": 0,
+      "totalSolved": 27
+    },
+    "score": 57,
+    "originalRank": 11,
+    "rankChange": "+1"
   },
   {
     "name": "Priya B",
@@ -139,21 +152,8 @@
       "totalSolved": 20
     },
     "score": 56,
-    "originalRank": 11,
-    "rankChange": 0
-  },
-  {
-    "name": "Sameer Upadhyay",
-    "id": "sameer2028",
-    "data": {
-      "easySolved": 12,
-      "mediumSolved": 14,
-      "hardSolved": 0,
-      "totalSolved": 26
-    },
-    "score": 54,
     "originalRank": 12,
-    "rankChange": 0
+    "rankChange": "-1"
   },
   {
     "name": "Roshan Singh",
@@ -195,6 +195,19 @@
     "rankChange": 0
   },
   {
+    "name": "Dev Patel",
+    "id": "Dev_D_Patel",
+    "data": {
+      "easySolved": 15,
+      "mediumSolved": 8,
+      "hardSolved": 0,
+      "totalSolved": 23
+    },
+    "score": 39,
+    "originalRank": 16,
+    "rankChange": "+1"
+  },
+  {
     "name": "Darshan Dalvi",
     "id": "error-inc",
     "data": {
@@ -204,34 +217,34 @@
       "totalSolved": 21
     },
     "score": 37,
-    "originalRank": 16,
-    "rankChange": 0
-  },
-  {
-    "name": "Dev Patel",
-    "id": "Dev_D_Patel",
-    "data": {
-      "easySolved": 15,
-      "mediumSolved": 7,
-      "hardSolved": 0,
-      "totalSolved": 22
-    },
-    "score": 36,
     "originalRank": 17,
-    "rankChange": 0
+    "rankChange": "-1"
   },
   {
     "name": "Yashaswini KP",
     "id": "Yashaswini_K_P",
     "data": {
       "easySolved": 1,
-      "mediumSolved": 7,
+      "mediumSolved": 8,
       "hardSolved": 2,
-      "totalSolved": 10
+      "totalSolved": 11
     },
-    "score": 32,
+    "score": 35,
     "originalRank": 18,
     "rankChange": "+1"
+  },
+  {
+    "name": "Harshad Bhalsing",
+    "id": "harsh-0_2",
+    "data": {
+      "easySolved": 1,
+      "mediumSolved": 6,
+      "hardSolved": 2,
+      "totalSolved": 9
+    },
+    "score": 29,
+    "originalRank": 19,
+    "rankChange": "-2"
   },
   {
     "name": "PRASATH S",
@@ -243,21 +256,8 @@
       "totalSolved": 19
     },
     "score": 27,
-    "originalRank": 19,
-    "rankChange": "+6"
-  },
-  {
-    "name": "Harshad Bhalsing",
-    "id": "harsh-0_2",
-    "data": {
-      "easySolved": 1,
-      "mediumSolved": 5,
-      "hardSolved": 2,
-      "totalSolved": 8
-    },
-    "score": 26,
     "originalRank": 20,
-    "rankChange": "-3"
+    "rankChange": "+5"
   },
   {
     "name": "Prathit Joshi",
