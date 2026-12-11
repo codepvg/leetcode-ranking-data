@@ -39,6 +39,19 @@
     "rankChange": "+3"
   },
   {
+    "name": "Maanya Danayak",
+    "id": "maanyadanayak",
+    "data": {
+      "easySolved": 1,
+      "mediumSolved": 3,
+      "hardSolved": 3,
+      "totalSolved": 7
+    },
+    "score": 25,
+    "originalRank": 3,
+    "rankChange": "+3"
+  },
+  {
     "name": "rohanonleetcode :P",
     "id": "Rohan-Mali",
     "data": {
@@ -61,8 +74,8 @@
       "totalSolved": 15
     },
     "score": 23,
-    "originalRank": 5,
-    "rankChange": 0
+    "originalRank": 6,
+    "rankChange": "-1"
   },
   {
     "name": "sagar nikat",
@@ -74,21 +87,8 @@
       "totalSolved": 7
     },
     "score": 23,
-    "originalRank": 5,
-    "rankChange": "-2"
-  },
-  {
-    "name": "Maanya Danayak",
-    "id": "maanyadanayak",
-    "data": {
-      "easySolved": 1,
-      "mediumSolved": 2,
-      "hardSolved": 3,
-      "totalSolved": 6
-    },
-    "score": 22,
-    "originalRank": 7,
-    "rankChange": "-1"
+    "originalRank": 6,
+    "rankChange": "-3"
   },
   {
     "name": "Sameer Upadhyay",
