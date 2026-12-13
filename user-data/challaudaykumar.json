@@ -1010,7 +1010,7 @@
     },
     {
       "date": "2026-12-13",
-      "easy": 147,
+      "easy": 149,
       "medium": 90,
       "hard": 13
     }
@@ -1021,21 +1021,21 @@
       "change": 0
     },
     "daily": {
-      "rank": 7,
-      "change": 0
+      "rank": 6,
+      "change": -3
     },
     "weekly": {
       "rank": 14,
       "change": -1
     },
     "monthly": {
-      "rank": 19,
-      "change": -1
+      "rank": 17,
+      "change": 1
     }
   },
   "streak": {
-    "current": 2,
+    "current": 3,
     "longest": 8,
-    "lastActiveDate": "2026-12-12"
+    "lastActiveDate": "2026-12-13"
   }
 }
