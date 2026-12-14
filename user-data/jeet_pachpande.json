@@ -1419,31 +1419,31 @@
     {
       "date": "2026-12-14",
       "easy": 90,
-      "medium": 114,
+      "medium": 116,
       "hard": 11
     }
   ],
   "leaderboardRanks": {
     "overall": {
-      "rank": 38,
-      "change": 0
-    },
-    "daily": {
-      "rank": 1,
-      "change": 0
-    },
-    "weekly": {
-      "rank": 25,
+      "rank": 36,
       "change": 2
     },
+    "daily": {
+      "rank": 4,
+      "change": 12
+    },
+    "weekly": {
+      "rank": 16,
+      "change": 11
+    },
     "monthly": {
-      "rank": 36,
-      "change": 0
+      "rank": 28,
+      "change": 8
     }
   },
   "streak": {
-    "current": 0,
+    "current": 1,
     "longest": 14,
-    "lastActiveDate": "2026-12-11"
+    "lastActiveDate": "2026-12-14"
   }
 }
