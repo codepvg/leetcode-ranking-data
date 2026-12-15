@@ -624,6 +624,19 @@
     "rankChange": 0
   },
   {
+    "name": "Darshan Dalvi",
+    "id": "error-inc",
+    "data": {
+      "easySolved": 63,
+      "mediumSolved": 69,
+      "hardSolved": 8,
+      "totalSolved": 140
+    },
+    "score": 310,
+    "originalRank": 49,
+    "rankChange": "+1"
+  },
+  {
     "name": "Eshani Misra",
     "id": "ESHA18",
     "data": {
@@ -634,19 +647,6 @@
     },
     "score": 310,
     "originalRank": 49,
-    "rankChange": 0
-  },
-  {
-    "name": "Darshan Dalvi",
-    "id": "error-inc",
-    "data": {
-      "easySolved": 63,
-      "mediumSolved": 68,
-      "hardSolved": 8,
-      "totalSolved": 139
-    },
-    "score": 307,
-    "originalRank": 50,
     "rankChange": 0
   },
   {
@@ -1199,12 +1199,12 @@
     "name": "Vanshika Maheshwari",
     "id": "vanshikamaheshwari",
     "data": {
-      "easySolved": 4,
+      "easySolved": 5,
       "mediumSolved": 5,
       "hardSolved": 3,
-      "totalSolved": 12
+      "totalSolved": 13
     },
-    "score": 34,
+    "score": 35,
     "originalRank": 93,
     "rankChange": "+5"
   },
