@@ -1,8 +1,16 @@
 {
-  "sync_time": "2026-12-16T17:40:01.152Z",
-  "rank_changes": [],
+  "sync_time": "2026-12-16T17:55:11.555Z",
+  "rank_changes": [
+    {
+      "username": "Mahalaxmi K",
+      "id": "Maha_0604",
+      "old_rank": 27,
+      "new_rank": 26,
+      "rank_delta": 1
+    }
+  ],
   "new_users": [],
-  "total_new_solves": 0,
-  "users_with_new_solves": 0,
-  "no_changes": true
+  "total_new_solves": 2,
+  "users_with_new_solves": 2,
+  "no_changes": false
 }
