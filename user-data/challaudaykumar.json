@@ -1029,22 +1029,22 @@
     {
       "date": "2026-12-16",
       "easy": 149,
-      "medium": 91,
+      "medium": 92,
       "hard": 13
     }
   ],
   "leaderboardRanks": {
     "overall": {
-      "rank": 39,
-      "change": 0
+      "rank": 38,
+      "change": 1
     },
     "daily": {
-      "rank": 14,
-      "change": 0
+      "rank": 8,
+      "change": -4
     },
     "weekly": {
-      "rank": 10,
-      "change": -1
+      "rank": 8,
+      "change": 1
     },
     "monthly": {
       "rank": 16,
@@ -1052,8 +1052,8 @@
     }
   },
   "streak": {
-    "current": 1,
+    "current": 2,
     "longest": 8,
-    "lastActiveDate": "2026-12-15"
+    "lastActiveDate": "2026-12-16"
   }
 }
