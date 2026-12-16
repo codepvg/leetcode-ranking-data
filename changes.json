@@ -1,8 +1,23 @@
 {
-  "sync_time": "2026-12-16T16:54:27.698Z",
-  "rank_changes": [],
+  "sync_time": "2026-12-16T17:09:38.167Z",
+  "rank_changes": [
+    {
+      "username": "Yash Jawale",
+      "id": "Cross440",
+      "old_rank": 65,
+      "new_rank": 64,
+      "rank_delta": 1
+    },
+    {
+      "username": "M R Krishni",
+      "id": "krishni_",
+      "old_rank": 64,
+      "new_rank": 65,
+      "rank_delta": -1
+    }
+  ],
   "new_users": [],
-  "total_new_solves": 9,
-  "users_with_new_solves": 7,
+  "total_new_solves": 2,
+  "users_with_new_solves": 2,
   "no_changes": false
 }
