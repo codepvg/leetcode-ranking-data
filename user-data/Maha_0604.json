@@ -1142,27 +1142,27 @@
     },
     {
       "date": "2026-12-16",
-      "easy": 0,
-      "medium": 0,
-      "hard": 0
+      "easy": 250,
+      "medium": 130,
+      "hard": 10
     }
   ],
   "leaderboardRanks": {
     "overall": {
-      "rank": 42,
-      "change": -15
+      "rank": 26,
+      "change": 1
     },
     "daily": {
       "rank": 1,
-      "change": 0
+      "change": 15
     },
     "weekly": {
-      "rank": 1,
-      "change": 0
+      "rank": 15,
+      "change": 3
     },
     "monthly": {
       "rank": 3,
-      "change": 0
+      "change": 1
     }
   },
   "streak": {
