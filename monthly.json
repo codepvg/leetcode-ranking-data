@@ -4,38 +4,12 @@
     "id": "PrimeLogic",
     "data": {
       "easySolved": 12,
-      "mediumSolved": 34,
+      "mediumSolved": 32,
       "hardSolved": 7,
-      "totalSolved": 53
+      "totalSolved": 51
     },
-    "score": 149,
+    "score": 143,
     "originalRank": 1,
-    "rankChange": 0
-  },
-  {
-    "name": "sagar nikat",
-    "id": "sagarnikat",
-    "data": {
-      "easySolved": 8,
-      "mediumSolved": 18,
-      "hardSolved": 8,
-      "totalSolved": 34
-    },
-    "score": 102,
-    "originalRank": 2,
-    "rankChange": 0
-  },
-  {
-    "name": "Diya Rambhai Odedara",
-    "id": "Diya_Rambhai_Odedara",
-    "data": {
-      "easySolved": 4,
-      "mediumSolved": 18,
-      "hardSolved": 8,
-      "totalSolved": 30
-    },
-    "score": 98,
-    "originalRank": 3,
     "rankChange": 0
   },
   {
@@ -48,8 +22,34 @@
       "totalSolved": 34
     },
     "score": 98,
-    "originalRank": 3,
+    "originalRank": 2,
     "rankChange": "+1"
+  },
+  {
+    "name": "sagar nikat",
+    "id": "sagarnikat",
+    "data": {
+      "easySolved": 8,
+      "mediumSolved": 18,
+      "hardSolved": 7,
+      "totalSolved": 33
+    },
+    "score": 97,
+    "originalRank": 3,
+    "rankChange": "-1"
+  },
+  {
+    "name": "Diya Rambhai Odedara",
+    "id": "Diya_Rambhai_Odedara",
+    "data": {
+      "easySolved": 4,
+      "mediumSolved": 18,
+      "hardSolved": 7,
+      "totalSolved": 29
+    },
+    "score": 93,
+    "originalRank": 4,
+    "rankChange": "-1"
   },
   {
     "name": "Rishab Chandgothia",
@@ -61,34 +61,21 @@
       "totalSolved": 45
     },
     "score": 93,
-    "originalRank": 5,
-    "rankChange": "-1"
+    "originalRank": 4,
+    "rankChange": "+1"
   },
   {
     "name": "rohanonleetcode :P",
     "id": "Rohan-Mali",
     "data": {
       "easySolved": 13,
-      "mediumSolved": 19,
+      "mediumSolved": 18,
       "hardSolved": 1,
-      "totalSolved": 33
+      "totalSolved": 32
     },
-    "score": 75,
+    "score": 72,
     "originalRank": 6,
-    "rankChange": "+1"
-  },
-  {
-    "name": "Elmajdoubi Yassine",
-    "id": "0x_naoki",
-    "data": {
-      "easySolved": 8,
-      "mediumSolved": 17,
-      "hardSolved": 3,
-      "totalSolved": 28
-    },
-    "score": 74,
-    "originalRank": 7,
-    "rankChange": "-1"
+    "rankChange": 0
   },
   {
     "name": "Maanya Danayak",
@@ -100,19 +87,32 @@
       "totalSolved": 23
     },
     "score": 69,
+    "originalRank": 7,
+    "rankChange": "+1"
+  },
+  {
+    "name": "Elmajdoubi Yassine",
+    "id": "0x_naoki",
+    "data": {
+      "easySolved": 8,
+      "mediumSolved": 15,
+      "hardSolved": 3,
+      "totalSolved": 26
+    },
+    "score": 68,
     "originalRank": 8,
-    "rankChange": 0
+    "rankChange": "-1"
   },
   {
     "name": "Sameer Upadhyay",
     "id": "sameer2028",
     "data": {
-      "easySolved": 11,
+      "easySolved": 10,
       "mediumSolved": 14,
       "hardSolved": 1,
-      "totalSolved": 26
+      "totalSolved": 25
     },
-    "score": 58,
+    "score": 57,
     "originalRank": 9,
     "rankChange": 0
   },
@@ -127,7 +127,7 @@
     },
     "score": 55,
     "originalRank": 10,
-    "rankChange": "+1"
+    "rankChange": 0
   },
   {
     "name": "Dev Patel",
@@ -143,19 +143,6 @@
     "rankChange": 0
   },
   {
-    "name": "Pari Patel",
-    "id": "PariChess07",
-    "data": {
-      "easySolved": 3,
-      "mediumSolved": 7,
-      "hardSolved": 5,
-      "totalSolved": 15
-    },
-    "score": 49,
-    "originalRank": 12,
-    "rankChange": "-2"
-  },
-  {
     "name": "PRASATH S",
     "id": "PRASATH1007",
     "data": {
@@ -165,21 +152,8 @@
       "totalSolved": 28
     },
     "score": 48,
-    "originalRank": 13,
+    "originalRank": 12,
     "rankChange": "+1"
-  },
-  {
-    "name": "Punya NHCE",
-    "id": "Punnya_956",
-    "data": {
-      "easySolved": 7,
-      "mediumSolved": 12,
-      "hardSolved": 1,
-      "totalSolved": 20
-    },
-    "score": 48,
-    "originalRank": 13,
-    "rankChange": 0
   },
   {
     "name": "Darshan Dalvi",
@@ -191,8 +165,34 @@
       "totalSolved": 24
     },
     "score": 46,
-    "originalRank": 15,
-    "rankChange": 0
+    "originalRank": 13,
+    "rankChange": "+2"
+  },
+  {
+    "name": "Pari Patel",
+    "id": "PariChess07",
+    "data": {
+      "easySolved": 3,
+      "mediumSolved": 7,
+      "hardSolved": 4,
+      "totalSolved": 14
+    },
+    "score": 44,
+    "originalRank": 14,
+    "rankChange": "-2"
+  },
+  {
+    "name": "Punya NHCE",
+    "id": "Punnya_956",
+    "data": {
+      "easySolved": 6,
+      "mediumSolved": 11,
+      "hardSolved": 1,
+      "totalSolved": 18
+    },
+    "score": 44,
+    "originalRank": 14,
+    "rankChange": "-1"
   },
   {
     "name": "Challa Uday Kumar",
@@ -218,33 +218,33 @@
     },
     "score": 35,
     "originalRank": 17,
-    "rankChange": "+2"
+    "rankChange": 0
   },
   {
     "name": "Ridima",
     "id": "dojakit",
     "data": {
       "easySolved": 4,
-      "mediumSolved": 10,
+      "mediumSolved": 9,
       "hardSolved": 0,
-      "totalSolved": 14
+      "totalSolved": 13
     },
-    "score": 34,
+    "score": 31,
     "originalRank": 18,
-    "rankChange": "-1"
+    "rankChange": 0
   },
   {
     "name": "Yashaswini KP",
     "id": "Yashaswini_K_P",
     "data": {
       "easySolved": 0,
-      "mediumSolved": 6,
+      "mediumSolved": 5,
       "hardSolved": 3,
-      "totalSolved": 9
+      "totalSolved": 8
     },
-    "score": 33,
+    "score": 30,
     "originalRank": 19,
-    "rankChange": "-2"
+    "rankChange": 0
   },
   {
     "name": "Divya Jadhav",
@@ -283,7 +283,7 @@
     },
     "score": 24,
     "originalRank": 22,
-    "rankChange": "-1"
+    "rankChange": 0
   },
   {
     "name": "Prathit Joshi",
@@ -296,19 +296,6 @@
     },
     "score": 24,
     "originalRank": 22,
-    "rankChange": "+1"
-  },
-  {
-    "name": "Roshan Singh",
-    "id": "roshankumar0036singh",
-    "data": {
-      "easySolved": 3,
-      "mediumSolved": 4,
-      "hardSolved": 1,
-      "totalSolved": 8
-    },
-    "score": 20,
-    "originalRank": 24,
     "rankChange": 0
   },
   {
@@ -334,7 +321,7 @@
       "totalSolved": 5
     },
     "score": 15,
-    "originalRank": 26,
+    "originalRank": 25,
     "rankChange": "+1"
   },
   {
@@ -347,8 +334,8 @@
       "totalSolved": 5
     },
     "score": 15,
-    "originalRank": 26,
-    "rankChange": 0
+    "originalRank": 25,
+    "rankChange": "+1"
   },
   {
     "name": "Shivam Gupta",
@@ -360,8 +347,8 @@
       "totalSolved": 3
     },
     "score": 11,
-    "originalRank": 28,
-    "rankChange": 0
+    "originalRank": 27,
+    "rankChange": "+1"
   },
   {
     "name": "Jeet Sudhish Pachpande",
@@ -373,19 +360,19 @@
       "totalSolved": 4
     },
     "score": 10,
-    "originalRank": 29,
-    "rankChange": 0
+    "originalRank": 28,
+    "rankChange": "+1"
   },
   {
     "name": "Yash Gaiwkad",
     "id": "yash_gaikwad_08",
     "data": {
       "easySolved": 1,
-      "mediumSolved": 3,
+      "mediumSolved": 2,
       "hardSolved": 0,
-      "totalSolved": 4
+      "totalSolved": 3
     },
-    "score": 10,
+    "score": 7,
     "originalRank": 29,
     "rankChange": 0
   },
@@ -399,7 +386,7 @@
       "totalSolved": 2
     },
     "score": 6,
-    "originalRank": 31,
+    "originalRank": 30,
     "rankChange": "+1"
   },
   {
@@ -412,21 +399,8 @@
       "totalSolved": 2
     },
     "score": 6,
-    "originalRank": 31,
+    "originalRank": 30,
     "rankChange": "+1"
-  },
-  {
-    "name": "Vishwajit Hodgar",
-    "id": "vishwajit15-git",
-    "data": {
-      "easySolved": 3,
-      "mediumSolved": 1,
-      "hardSolved": 0,
-      "totalSolved": 4
-    },
-    "score": 6,
-    "originalRank": 31,
-    "rankChange": 0
   },
   {
     "name": "ARCHANA KUMARI",
@@ -438,8 +412,8 @@
       "totalSolved": 3
     },
     "score": 5,
-    "originalRank": 34,
-    "rankChange": "+1"
+    "originalRank": 32,
+    "rankChange": "+2"
   },
   {
     "name": "Anushka Prasad",
@@ -451,8 +425,21 @@
       "totalSolved": 1
     },
     "score": 5,
-    "originalRank": 34,
-    "rankChange": "+1"
+    "originalRank": 32,
+    "rankChange": "+2"
+  },
+  {
+    "name": "Vishwajit Hodgar",
+    "id": "vishwajit15-git",
+    "data": {
+      "easySolved": 2,
+      "mediumSolved": 1,
+      "hardSolved": 0,
+      "totalSolved": 3
+    },
+    "score": 5,
+    "originalRank": 32,
+    "rankChange": "-1"
   },
   {
     "name": "Yash Jawale",
@@ -464,8 +451,8 @@
       "totalSolved": 2
     },
     "score": 4,
-    "originalRank": 36,
-    "rankChange": "+20"
+    "originalRank": 35,
+    "rankChange": "+1"
   },
   {
     "name": "Thejaswini",
@@ -477,7 +464,7 @@
       "totalSolved": 2
     },
     "score": 4,
-    "originalRank": 36,
+    "originalRank": 35,
     "rankChange": "+1"
   },
   {
@@ -490,8 +477,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Anshika Agrawal",
@@ -503,8 +490,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Anurag",
@@ -516,8 +503,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Aryan Anoop Parihar",
@@ -529,8 +516,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Raviteja P",
@@ -542,21 +529,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
-  },
-  {
-    "name": "Kiran Zagade",
-    "id": "Kiran_zagade",
-    "data": {
-      "easySolved": 3,
-      "mediumSolved": 0,
-      "hardSolved": 0,
-      "totalSolved": 3
-    },
-    "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "M R Krishni",
@@ -568,8 +542,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "jerusha",
@@ -581,8 +555,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Mythri",
@@ -594,8 +568,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Nikhil",
@@ -607,8 +581,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Ruturaj Tushar Pandit",
@@ -620,8 +594,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Saniya Gupte",
@@ -633,8 +607,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Shrinidhi Upadhye",
@@ -646,8 +620,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": "-6"
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Triveni Waghole",
@@ -659,8 +633,8 @@
       "totalSolved": 1
     },
     "score": 3,
-    "originalRank": 38,
-    "rankChange": 0
+    "originalRank": 37,
+    "rankChange": "+1"
   },
   {
     "name": "Abhinav Deval",
@@ -672,8 +646,21 @@
       "totalSolved": 2
     },
     "score": 2,
-    "originalRank": 52,
-    "rankChange": "-1"
+    "originalRank": 50,
+    "rankChange": "+2"
+  },
+  {
+    "name": "Kiran Zagade",
+    "id": "Kiran_zagade",
+    "data": {
+      "easySolved": 2,
+      "mediumSolved": 0,
+      "hardSolved": 0,
+      "totalSolved": 2
+    },
+    "score": 2,
+    "originalRank": 50,
+    "rankChange": "-12"
   },
   {
     "name": "Mahantesh madalgi",
@@ -685,8 +672,8 @@
       "totalSolved": 2
     },
     "score": 2,
-    "originalRank": 52,
-    "rankChange": "-1"
+    "originalRank": 50,
+    "rankChange": "+2"
   },
   {
     "name": "Vedika Gulwani",
@@ -698,8 +685,8 @@
       "totalSolved": 2
     },
     "score": 2,
-    "originalRank": 52,
-    "rankChange": "-1"
+    "originalRank": 50,
+    "rankChange": "+2"
   },
   {
     "name": "Atharv Arvind Deshmukh",
@@ -711,8 +698,8 @@
       "totalSolved": 1
     },
     "score": 1,
-    "originalRank": 55,
-    "rankChange": "-1"
+    "originalRank": 54,
+    "rankChange": "+1"
   },
   {
     "name": "Avinash Ganore",
@@ -724,8 +711,8 @@
       "totalSolved": 1
     },
     "score": 1,
-    "originalRank": 55,
-    "rankChange": "-1"
+    "originalRank": 54,
+    "rankChange": "+1"
   },
   {
     "name": "nikita sharma",
@@ -737,7 +724,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -750,7 +737,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -763,7 +750,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -776,7 +763,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -789,7 +776,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -802,7 +789,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -815,7 +802,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -828,7 +815,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -841,7 +828,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -854,7 +841,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -867,7 +854,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -880,7 +867,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -893,7 +880,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -906,7 +893,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -919,7 +906,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -932,7 +919,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -945,7 +932,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -958,7 +945,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -971,7 +958,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -984,7 +971,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -997,7 +984,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1010,7 +997,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1023,7 +1010,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1036,7 +1023,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1049,7 +1036,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1062,7 +1049,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1075,7 +1062,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1088,7 +1075,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1101,7 +1088,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1114,7 +1101,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1127,7 +1114,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1140,7 +1127,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1153,7 +1140,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1166,7 +1153,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1179,7 +1166,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1192,7 +1179,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1205,7 +1192,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1218,7 +1205,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1231,7 +1218,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1244,7 +1231,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1257,7 +1244,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1270,7 +1257,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1283,7 +1270,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1296,7 +1283,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1309,7 +1296,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1322,7 +1309,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1335,7 +1322,20 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
+    "rankChange": 0
+  },
+  {
+    "name": "Roshan Singh",
+    "id": "roshankumar0036singh",
+    "data": {
+      "easySolved": 0,
+      "mediumSolved": 0,
+      "hardSolved": 0,
+      "totalSolved": 0
+    },
+    "score": 0,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1348,7 +1348,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1361,7 +1361,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1374,7 +1374,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1387,7 +1387,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1400,7 +1400,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1413,7 +1413,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1426,7 +1426,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1439,7 +1439,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1452,7 +1452,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1465,7 +1465,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1478,7 +1478,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1491,7 +1491,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1504,7 +1504,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1517,7 +1517,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1530,7 +1530,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1543,7 +1543,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1556,7 +1556,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1569,7 +1569,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1582,7 +1582,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1595,7 +1595,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1608,7 +1608,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1621,7 +1621,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1634,7 +1634,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1647,7 +1647,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   },
   {
@@ -1660,7 +1660,7 @@
       "totalSolved": 0
     },
     "score": 0,
-    "originalRank": 57,
+    "originalRank": 56,
     "rankChange": 0
   }
 ]
