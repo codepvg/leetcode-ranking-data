@@ -91,6 +91,19 @@
     "rankChange": 0
   },
   {
+    "name": "Maanya Danayak",
+    "id": "maanyadanayak",
+    "data": {
+      "easySolved": 2,
+      "mediumSolved": 2,
+      "hardSolved": 2,
+      "totalSolved": 6
+    },
+    "score": 18,
+    "originalRank": 8,
+    "rankChange": "+3"
+  },
+  {
     "name": "Sameer Upadhyay",
     "id": "sameer2028",
     "data": {
@@ -113,8 +126,8 @@
       "totalSolved": 7
     },
     "score": 15,
-    "originalRank": 9,
-    "rankChange": "-2"
+    "originalRank": 10,
+    "rankChange": "-3"
   },
   {
     "name": "Rishab Chandgothia",
@@ -126,8 +139,8 @@
       "totalSolved": 7
     },
     "score": 15,
-    "originalRank": 9,
-    "rankChange": "+1"
+    "originalRank": 10,
+    "rankChange": 0
   },
   {
     "name": "PRASATH S",
@@ -139,21 +152,8 @@
       "totalSolved": 6
     },
     "score": 14,
-    "originalRank": 11,
-    "rankChange": "+1"
-  },
-  {
-    "name": "Maanya Danayak",
-    "id": "maanyadanayak",
-    "data": {
-      "easySolved": 2,
-      "mediumSolved": 2,
-      "hardSolved": 1,
-      "totalSolved": 5
-    },
-    "score": 13,
     "originalRank": 12,
-    "rankChange": "-1"
+    "rankChange": 0
   },
   {
     "name": "Dev Patel",
