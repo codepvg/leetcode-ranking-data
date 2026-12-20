@@ -572,6 +572,19 @@
     "rankChange": 0
   },
   {
+    "name": "Vishwajit Hodgar",
+    "id": "vishwajit15-git",
+    "data": {
+      "easySolved": 70,
+      "mediumSolved": 88,
+      "hardSolved": 11,
+      "totalSolved": 169
+    },
+    "score": 389,
+    "originalRank": 45,
+    "rankChange": "+1"
+  },
+  {
     "name": "Prathit Joshi",
     "id": "prathitjoshi",
     "data": {
@@ -581,21 +594,8 @@
       "totalSolved": 160
     },
     "score": 386,
-    "originalRank": 45,
-    "rankChange": 0
-  },
-  {
-    "name": "Vishwajit Hodgar",
-    "id": "vishwajit15-git",
-    "data": {
-      "easySolved": 70,
-      "mediumSolved": 86,
-      "hardSolved": 11,
-      "totalSolved": 167
-    },
-    "score": 383,
     "originalRank": 46,
-    "rankChange": 0
+    "rankChange": "-1"
   },
   {
     "name": "Mythri",
@@ -1043,12 +1043,12 @@
     "name": "Yash Gaiwkad",
     "id": "yash_gaikwad_08",
     "data": {
-      "easySolved": 19,
+      "easySolved": 20,
       "mediumSolved": 19,
       "hardSolved": 0,
-      "totalSolved": 38
+      "totalSolved": 39
     },
-    "score": 76,
+    "score": 77,
     "originalRank": 81,
     "rankChange": 0
   },
