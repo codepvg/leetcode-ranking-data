@@ -1162,7 +1162,7 @@
       "date": "2026-12-21",
       "easy": 485,
       "medium": 404,
-      "hard": 70
+      "hard": 71
     }
   ],
   "leaderboardRanks": {
@@ -1171,12 +1171,12 @@
       "change": 0
     },
     "daily": {
-      "rank": 2,
-      "change": 0
+      "rank": 1,
+      "change": 7
     },
     "weekly": {
-      "rank": 2,
-      "change": -1
+      "rank": 1,
+      "change": 0
     },
     "monthly": {
       "rank": 1,
@@ -1184,8 +1184,8 @@
     }
   },
   "streak": {
-    "current": 10,
+    "current": 11,
     "longest": 36,
-    "lastActiveDate": "2026-12-20"
+    "lastActiveDate": "2026-12-21"
   }
 }
