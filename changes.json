@@ -1,8 +1,23 @@
 {
-  "sync_time": "2026-12-21T10:39:35.534Z",
-  "rank_changes": [],
+  "sync_time": "2026-12-21T14:41:14.708Z",
+  "rank_changes": [
+    {
+      "username": "Anshika Agrawal",
+      "id": "anshikaagr",
+      "old_rank": 78,
+      "new_rank": 75,
+      "rank_delta": 3
+    },
+    {
+      "username": "Aryan Anoop Parihar",
+      "id": "AryanParihar07",
+      "old_rank": 75,
+      "new_rank": 76,
+      "rank_delta": -1
+    }
+  ],
   "new_users": [],
-  "total_new_solves": 0,
-  "users_with_new_solves": 0,
-  "no_changes": true
+  "total_new_solves": 13,
+  "users_with_new_solves": 7,
+  "no_changes": false
 }
