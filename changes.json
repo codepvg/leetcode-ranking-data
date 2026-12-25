@@ -1,8 +1,16 @@
 {
-  "sync_time": "2026-12-25T12:33:42.248Z",
-  "rank_changes": [],
+  "sync_time": "2026-12-25T12:48:49.447Z",
+  "rank_changes": [
+    {
+      "username": "Aryan Shashikant Patil",
+      "id": "aryanpatil123",
+      "old_rank": 21,
+      "new_rank": 20,
+      "rank_delta": 1
+    }
+  ],
   "new_users": [],
-  "total_new_solves": 0,
-  "users_with_new_solves": 0,
-  "no_changes": true
+  "total_new_solves": 1,
+  "users_with_new_solves": 1,
+  "no_changes": false
 }
