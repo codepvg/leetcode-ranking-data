@@ -1,8 +1,16 @@
 {
-  "sync_time": "2026-12-25T13:34:18.429Z",
-  "rank_changes": [],
+  "sync_time": "2026-12-25T13:49:26.769Z",
+  "rank_changes": [
+    {
+      "username": "Anshika Agrawal",
+      "id": "anshikaagr",
+      "old_rank": 74,
+      "new_rank": 73,
+      "rank_delta": 1
+    }
+  ],
   "new_users": [],
-  "total_new_solves": 0,
-  "users_with_new_solves": 0,
-  "no_changes": true
+  "total_new_solves": 1,
+  "users_with_new_solves": 1,
+  "no_changes": false
 }

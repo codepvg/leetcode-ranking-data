@@ -1,20 +1,20 @@
 {
   "leaderboardRanks": {
     "overall": {
-      "rank": 74,
-      "change": 0
+      "rank": 73,
+      "change": 1
     },
     "daily": {
-      "rank": 13,
-      "change": 0
+      "rank": 2,
+      "change": 5
     },
     "weekly": {
       "rank": 2,
       "change": 0
     },
     "monthly": {
-      "rank": 15,
-      "change": 0
+      "rank": 13,
+      "change": 2
     }
   },
   "history": [
@@ -885,13 +885,13 @@
     {
       "date": "2026-12-25",
       "easy": 25,
-      "medium": 29,
+      "medium": 30,
       "hard": 1
     }
   ],
   "streak": {
-    "current": 1,
+    "current": 2,
     "longest": 5,
-    "lastActiveDate": "2026-12-24"
+    "lastActiveDate": "2026-12-25"
   }
 }
