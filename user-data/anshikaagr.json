@@ -1,16 +1,16 @@
 {
   "leaderboardRanks": {
     "overall": {
-      "rank": 73,
-      "change": 0
+      "rank": 71,
+      "change": 2
     },
     "daily": {
-      "rank": 15,
-      "change": 0
+      "rank": 3,
+      "change": 3
     },
     "weekly": {
-      "rank": 3,
-      "change": -1
+      "rank": 2,
+      "change": 0
     },
     "monthly": {
       "rank": 10,
@@ -896,14 +896,14 @@
     },
     {
       "date": "2026-12-27",
-      "easy": 30,
+      "easy": 36,
       "medium": 30,
       "hard": 1
     }
   ],
   "streak": {
-    "current": 3,
+    "current": 4,
     "longest": 5,
-    "lastActiveDate": "2026-12-26"
+    "lastActiveDate": "2026-12-27"
   }
 }
