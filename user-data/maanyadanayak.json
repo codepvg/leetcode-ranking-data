@@ -1109,6 +1109,12 @@
       "easy": 59,
       "medium": 84,
       "hard": 14
+    },
+    {
+      "date": "2026-12-27",
+      "easy": 59,
+      "medium": 84,
+      "hard": 14
     }
   ],
   "leaderboardRanks": {
@@ -1117,16 +1123,16 @@
       "change": 0
     },
     "daily": {
-      "rank": 9,
-      "change": -4
-    },
-    "weekly": {
-      "rank": 7,
+      "rank": 1,
       "change": 0
     },
-    "monthly": {
-      "rank": 8,
+    "weekly": {
+      "rank": 6,
       "change": 1
+    },
+    "monthly": {
+      "rank": 9,
+      "change": -1
     }
   },
   "streak": {
