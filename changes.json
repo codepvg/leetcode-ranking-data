@@ -1,16 +1,23 @@
 {
-  "sync_time": "2026-12-27T18:27:33.592Z",
+  "sync_time": "2026-12-27T18:42:45.039Z",
   "rank_changes": [
     {
-      "username": "Aditya sarse",
-      "id": "cxV1JzH5C2",
-      "old_rank": 44,
-      "new_rank": 43,
+      "username": "Harshal Mahajan",
+      "id": "Harshal2613",
+      "old_rank": 43,
+      "new_rank": 44,
+      "rank_delta": -1
+    },
+    {
+      "username": "Kiran Zagade",
+      "id": "Kiran_zagade",
+      "old_rank": 58,
+      "new_rank": 57,
       "rank_delta": 1
     }
   ],
   "new_users": [],
-  "total_new_solves": 1,
-  "users_with_new_solves": 1,
+  "total_new_solves": 2,
+  "users_with_new_solves": 2,
   "no_changes": false
 }
