@@ -247,6 +247,19 @@
     "rankChange": 0
   },
   {
+    "name": "Khwaish Garg",
+    "id": "KhwaishGarg",
+    "data": {
+      "easySolved": 4,
+      "mediumSolved": 6,
+      "hardSolved": 2,
+      "totalSolved": 12
+    },
+    "score": 32,
+    "originalRank": 20,
+    "rankChange": "+4"
+  },
+  {
     "name": "Yashaswini KP",
     "id": "Yashaswini_K_P",
     "data": {
@@ -269,8 +282,8 @@
       "totalSolved": 11
     },
     "score": 31,
-    "originalRank": 21,
-    "rankChange": 0
+    "originalRank": 22,
+    "rankChange": "-1"
   },
   {
     "name": "Divya Jadhav",
@@ -282,8 +295,8 @@
       "totalSolved": 18
     },
     "score": 30,
-    "originalRank": 22,
-    "rankChange": "+1"
+    "originalRank": 23,
+    "rankChange": 0
   },
   {
     "name": "Ridima",
@@ -295,21 +308,8 @@
       "totalSolved": 11
     },
     "score": 29,
-    "originalRank": 23,
-    "rankChange": "-2"
-  },
-  {
-    "name": "Khwaish Garg",
-    "id": "KhwaishGarg",
-    "data": {
-      "easySolved": 4,
-      "mediumSolved": 5,
-      "hardSolved": 2,
-      "totalSolved": 11
-    },
-    "score": 29,
-    "originalRank": 23,
-    "rankChange": "+1"
+    "originalRank": 24,
+    "rankChange": "-3"
   },
   {
     "name": "Yash Gaiwkad",
@@ -321,8 +321,8 @@
       "totalSolved": 11
     },
     "score": 29,
-    "originalRank": 23,
-    "rankChange": "+2"
+    "originalRank": 24,
+    "rankChange": "+1"
   },
   {
     "name": "Neevan Redkar",
