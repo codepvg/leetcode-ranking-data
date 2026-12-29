@@ -3086,32 +3086,32 @@
     },
     {
       "date": "2026-12-29",
-      "easy": 21,
+      "easy": 22,
       "medium": 24,
       "hard": 1
     }
   ],
   "leaderboardRanks": {
     "overall": {
-      "rank": 74,
-      "change": 6
-    },
-    "daily": {
-      "rank": 2,
+      "rank": 80,
       "change": 0
     },
+    "daily": {
+      "rank": 7,
+      "change": 13
+    },
     "weekly": {
-      "rank": 17,
-      "change": -2
+      "rank": 20,
+      "change": -5
     },
     "monthly": {
-      "rank": 21,
-      "change": 4
+      "rank": 23,
+      "change": 2
     }
   },
   "streak": {
-    "current": 0,
+    "current": 1,
     "longest": 3,
-    "lastActiveDate": "2026-12-25"
+    "lastActiveDate": "2026-12-29"
   }
 }

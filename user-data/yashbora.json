@@ -3105,31 +3105,31 @@
     {
       "date": "2026-12-29",
       "easy": 185,
-      "medium": 226,
-      "hard": 31
+      "medium": 227,
+      "hard": 32
     }
   ],
   "leaderboardRanks": {
     "overall": {
-      "rank": 13,
-      "change": 0
-    },
-    "daily": {
-      "rank": 2,
-      "change": 0
-    },
-    "weekly": {
-      "rank": 4,
+      "rank": 12,
       "change": 1
     },
+    "daily": {
+      "rank": 1,
+      "change": 1
+    },
+    "weekly": {
+      "rank": 3,
+      "change": 2
+    },
     "monthly": {
-      "rank": 15,
-      "change": 3
+      "rank": 18,
+      "change": 0
     }
   },
   "streak": {
-    "current": 1,
+    "current": 2,
     "longest": 45,
-    "lastActiveDate": "2026-12-28"
+    "lastActiveDate": "2026-12-29"
   }
 }
