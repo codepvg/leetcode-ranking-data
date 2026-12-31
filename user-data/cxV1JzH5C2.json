@@ -2807,28 +2807,34 @@
       "easy": 93,
       "medium": 89,
       "hard": 13
+    },
+    {
+      "date": "2026-12-31",
+      "easy": 93,
+      "medium": 89,
+      "hard": 13
     }
   ],
   "leaderboardRanks": {
     "overall": {
       "rank": 44,
-      "change": -1
+      "change": 0
     },
     "daily": {
-      "rank": 21,
+      "rank": 1,
       "change": 0
     },
     "weekly": {
-      "rank": 18,
-      "change": 0
+      "rank": 15,
+      "change": 3
     },
     "monthly": {
       "rank": 32,
-      "change": 1
+      "change": 0
     }
   },
   "streak": {
-    "current": 3,
+    "current": 0,
     "longest": 22,
     "lastActiveDate": "2026-12-29"
   }
