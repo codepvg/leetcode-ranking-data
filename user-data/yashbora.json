@@ -3123,7 +3123,7 @@
     {
       "date": "2027-01-01",
       "easy": 188,
-      "medium": 230,
+      "medium": 231,
       "hard": 32
     }
   ],
@@ -3134,20 +3134,20 @@
     },
     "daily": {
       "rank": 1,
-      "change": 0
+      "change": 2
     },
     "weekly": {
       "rank": 2,
       "change": 0
     },
     "monthly": {
-      "rank": 15,
-      "change": 1
+      "rank": 14,
+      "change": 2
     }
   },
   "streak": {
-    "current": 4,
+    "current": 5,
     "longest": 45,
-    "lastActiveDate": "2026-12-31"
+    "lastActiveDate": "2027-01-01"
   }
 }
