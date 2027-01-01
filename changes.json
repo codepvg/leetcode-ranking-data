@@ -1,8 +1,23 @@
 {
-  "sync_time": "2027-01-01T11:49:53.706Z",
-  "rank_changes": [],
+  "sync_time": "2027-01-01T17:12:31.659Z",
+  "rank_changes": [
+    {
+      "username": "Sakshi Arun Kapase",
+      "id": "Sakshi_Kapase",
+      "old_rank": 70,
+      "new_rank": 68,
+      "rank_delta": 2
+    },
+    {
+      "username": "QA Probe",
+      "id": "leetcode",
+      "old_rank": 69,
+      "new_rank": 70,
+      "rank_delta": -1
+    }
+  ],
   "new_users": [],
-  "total_new_solves": 0,
-  "users_with_new_solves": 0,
-  "no_changes": true
+  "total_new_solves": 8,
+  "users_with_new_solves": 7,
+  "no_changes": false
 }
