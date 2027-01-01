@@ -1223,24 +1223,30 @@
       "easy": 173,
       "medium": 203,
       "hard": 11
+    },
+    {
+      "date": "2027-01-01",
+      "easy": 173,
+      "medium": 203,
+      "hard": 11
     }
   ],
   "leaderboardRanks": {
     "overall": {
       "rank": 20,
-      "change": -1
+      "change": 0
     },
     "daily": {
-      "rank": 9,
+      "rank": 1,
       "change": 0
     },
     "weekly": {
-      "rank": 15,
-      "change": 0
+      "rank": 17,
+      "change": -2
     },
     "monthly": {
       "rank": 10,
-      "change": -1
+      "change": 0
     }
   },
   "streak": {
