@@ -1,8 +1,16 @@
 {
-  "sync_time": "2027-01-02T04:58:05.213Z",
-  "rank_changes": [],
+  "sync_time": "2027-01-02T05:13:14.518Z",
+  "rank_changes": [
+    {
+      "username": "Sameer Upadhyay",
+      "id": "sameer2028",
+      "old_rank": 20,
+      "new_rank": 19,
+      "rank_delta": 1
+    }
+  ],
   "new_users": [],
-  "total_new_solves": 0,
-  "users_with_new_solves": 0,
-  "no_changes": true
+  "total_new_solves": 1,
+  "users_with_new_solves": 1,
+  "no_changes": false
 }
